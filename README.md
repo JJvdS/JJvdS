@@ -16,4 +16,4 @@
 
 [![Tools](https://skillicons.dev/icons?i=figma,ps,ae,blender,threejs,vscode,eclipse&theme=dark)](https://skillicons.dev)
 
-Currently sharpening / focussing on OCaml and C++, drawn to functional programming, low level systems and cybersec.
+Currently working on automation elements of my ghost production workflow, making my turnaround even faster than 2hrs from start->edmw upload.
